@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Journal - MindMate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🧠 MindMate</h1>
+</header>
+
+<section class="about">
+    <h2>📓 Your Journal</h2>
+    <p>Write your thoughts, feelings, and experiences.</p>
+
+    <input id="journalTitle" type="text" placeholder="Title (optional)" style="width:80%; padding:10px; margin-top:20px;" />
+    <textarea id="journalText" placeholder="Write your thoughts here..." style="width:80%; height:150px; margin-top:20px;"></textarea>
+
+    <br><br>
+
+    <button onclick="saveJournal()">Save</button>
+    <p id="journalMsg" style="margin-top:12px;"></p>
+</section>
+
+<footer>
+    <p>© 2026 MindMate</p>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>

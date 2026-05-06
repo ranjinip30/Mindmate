@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard - MindMate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🧠 MindMate Dashboard</h1>
+</header>
+
+<section class="about">
+
+    <h2>👤 Profile</h2>
+    <p id="userEmail"></p>
+
+    <h2>⏱️ Daily Time Spent</h2>
+    <p id="timeSpent">0 minutes</p>
+
+    <button onclick="addTime()">+ Add 10 Minutes</button>
+
+    <br><br>
+
+    <button onclick="logout()">Logout 🚪</button>
+
+</section>
+
+<script src="app.js"></script>
+<script>
+
+loadDashboard();
+
+// 📧 Get logged-in user
+const email = localStorage.getItem("loggedInUser");
+
+// Redirect if not logged in
+if (!email) {
+    window.location.href = "index.html";
+}
+
+// Show email
+// `loadDashboard` will improve this if profile data is available
+if (document.getElementById("userEmail")) {
+    document.getElementById("userEmail").innerText = "Logged in as: " + email;
+}
+
+// ⏱️ Time Tracking
+let time = localStorage.getItem(email + "_time") || 0;
+document.getElementById("timeSpent").innerText = time + " minutes";
+
+function addTime() {
+    time = parseInt(time) + 10;
+    localStorage.setItem(email + "_time", time);
+    document.getElementById("timeSpent").innerText = time + " minutes";
+}
+
+</script>
+
+</body>
+</html>

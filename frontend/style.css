@@ -1,0 +1,146 @@
+/* General */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f9f9;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #4CAF93;
+    color: white;
+    padding: 15px 30px;
+}
+
+header nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(to right, #4CAF93, #6dd5ed);
+    color: white;
+}
+
+.hero button {
+    padding: 10px 20px;
+    border: none;
+    background: white;
+    color: #4CAF93;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Features */
+.features {
+    text-align: center;
+    padding: 50px;
+}
+
+.card {
+    display: inline-block;
+    width: 250px;
+    margin: 15px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* About */
+.about {
+    padding: 40px;
+    text-align: center;
+    background: #e8f6f3;
+}
+
+/* Contact */
+.contact {
+    padding: 40px;
+    text-align: center;
+}
+
+.contact form {
+    max-width: 500px;
+    margin: auto;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.contact button {
+    background: #4CAF93;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #4CAF93;
+    color: white;
+}
+.card-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.card-link .card {
+    transition: 0.3s;
+}
+
+.card-link .card:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+/* Small centered login box */
+.login-box {
+    width: 300px;
+    margin: auto;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.login-box button {
+    width: 100%;
+    margin-top: 8px;
+    padding: 8px;
+    background: #4CAF93;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background: #3a8f7a;
+}
+.card-link {
+    text-decoration: none;
+    color: inherit;
+}

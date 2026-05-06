@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindMate</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Smooth scroll -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>🧠 MindMate</h1>
+    <nav>
+    <a href="#">Home</a>
+    <a href="#features">Features</a>
+    <a href="#auth">Login</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Your Mental Wellness Companion</h2>
+    <p>Track mood, relax your mind, and stay positive every day.</p>
+
+    <!-- ✅ Get Started scroll -->
+    <a href="#features">
+        <button>Get Started</button>
+    </a>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="features">
+    <h2>Our Features</h2>
+
+    <!-- Mood -->
+    <a href="mood.html" class="card-link">
+        <div class="card">
+            <h3>😊 Mood Tracker</h3>
+            <p>Track your daily emotions easily.</p>
+        </div>
+    </a>
+
+    <!-- Meditation -->
+    <a href="meditation.html" class="card-link">
+        <div class="card">
+            <h3>🧘 Meditation</h3>
+            <p>Relax with guided meditation sessions.</p>
+        </div>
+    </a>
+
+    <!-- Journal -->
+    <a href="journal.html" class="card-link">
+        <div class="card">
+            <h3>📓 Journal</h3>
+            <p>Write your thoughts and reduce stress.</p>
+        </div>
+    </a>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+    <h2>About MindMate</h2>
+
+    <p>
+        MindMate is your personal mental wellness companion designed to help you 
+        manage stress, track emotions, and build a healthier mindset in your daily life.
+    </p>
+
+    <p>
+        Our platform provides simple tools like mood tracking, guided meditation, 
+        and journaling to support your emotional well-being. Whether you're feeling 
+        stressed, anxious, or just want to stay mindful, MindMate helps you stay balanced.
+    </p>
+
+    <p>
+        We believe mental health is just as important as physical health. With a clean 
+        and easy-to-use interface, MindMate makes self-care a part of your everyday routine.
+    </p>
+</section>
+
+<!-- LOGIN -->
+<section id="auth" class="contact">
+
+    <h2>Login / Signup</h2>
+
+    <div class="login-box">
+        <input type="email" id="email" placeholder="Email">
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="signup()">Sign Up</button>
+        <button onclick="login()">Login</button>
+    </div>
+
+    <p id="loginMsg"></p>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 MindMate | Stay Positive 💚</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Meditation - MindMate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🧠 MindMate</h1>
+</header>
+
+<section class="about">
+    <h2>🧘 Meditation</h2>
+    <p>Choose a method to relax your mind.</p>
+
+    <!-- 🌿 BREATHING -->
+    <h3>🌿 Breathing Techniques</h3>
+    <div class="features">
+        <div class="card" onclick="showBreathing('box')">Box Breathing</div>
+        <div class="card" onclick="showBreathing('478')">4-7-8 Breathing</div>
+        <div class="card" onclick="showBreathing('belly')">Deep Belly Breathing</div>
+    </div>
+
+    <!-- 🌊 MUSIC -->
+    <h3>🌊 Relaxing Sounds</h3>
+    <div class="features">
+        <div class="card" onclick="playMusic('rain')">🌧️ Rain</div>
+        <div class="card" onclick="playMusic('ocean')">🌊 Ocean</div>
+        <div class="card" onclick="playMusic('piano')">🎹 Piano</div>
+    </div>
+
+    <p id="nowPlaying" style="margin-top:10px;"></p>
+    <button onclick="stopMusic()">⏹ Stop Sound</button>
+
+    <!-- 🧠 FOCUS -->
+    <h3>🧠 Focus Meditation</h3>
+    <div class="features">
+        <div class="card" onclick="showFocus('breath')">Breath Focus</div>
+        <div class="card" onclick="showFocus('mantra')">Mantra Meditation</div>
+        <div class="card" onclick="showFocus('body')">Body Scan</div>
+    </div>
+    <audio id="player"></audio>
+<p id="nowPlaying"></p>
+
+    <!-- OUTPUT -->
+    <div id="output" style="margin-top:30px; font-size:16px;"></div>
+
+</section>
+
+<footer>
+    <p>© 2026 MindMate</p>
+</footer>
+
+<script>
+
+// 🌿 BREATHING
+function showBreathing(type) {
+    let text = "";
+
+    if (type === "box") {
+        text = "Box Breathing:\nInhale 4 sec → Hold 4 sec → Exhale 4 sec → Hold 4 sec.";
+    }
+    else if (type === "478") {
+        text = "4-7-8 Breathing:\nInhale 4 sec → Hold 7 sec → Exhale 8 sec.";
+    }
+    else if (type === "belly") {
+        text = "Deep Belly Breathing:\nInhale deeply through nose, stomach expands → Exhale slowly.";
+    }
+
+    document.getElementById("output").innerText = text;
+}
+
+
+// 🌊 MUSIC (NATURAL SOUNDS)
+
+function playMusic(type) {
+    const player = document.getElementById("player");
+
+    // clear other text
+    document.getElementById("output").innerText = "";
+
+    if (type === "rain") {
+        player.src = "https://www.soundjay.com/nature/rain-01.mp3";
+        document.getElementById("nowPlaying").innerText = "Playing: Rain 🌧️";
+    }
+
+    else if (type === "ocean") {
+        player.src = "https://www.soundjay.com/nature/ocean-wave-1.mp3";
+        document.getElementById("nowPlaying").innerText = "Playing: Ocean 🌊";
+    }
+
+    else if (type === "piano") {
+        player.src = "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3";
+        document.getElementById("nowPlaying").innerText = "Playing: Music 🎹";
+    }
+
+    player.volume = 0.3;
+    player.loop = true;
+    player.play();
+}
+
+function stopMusic() {
+    const player = document.getElementById("player");
+    player.pause();
+    document.getElementById("nowPlaying").innerText = "Stopped";
+}
+
+// 🧠 FOCUS
+function showFocus(type) {
+    let text = "";
+
+    if (type === "breath") {
+        text = "Breath Focus Meditation:\nFocus only on your breathing and ignore distractions.";
+    }
+    else if (type === "mantra") {
+        text = "Mantra Meditation:\nRepeat a calming word like 'Om' to stay centered.";
+    }
+    else if (type === "body") {
+        text = "Body Scan Meditation:\nFocus on each part of your body step-by-step.";
+    }
+
+    document.getElementById("output").innerText = text;
+}
+
+</script>
+
+</body>
+</html>
